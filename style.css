@@ -1,0 +1,351 @@
+:root {
+  --bg: #fffbf7;
+  --surface: #ffffff;
+  --surface-warm: #fff7ed;
+  --border: #fed7aa;
+  --border-subtle: #f1e5d8;
+  --text: #1c1917;
+  --muted: #57534e;
+  --accent: #ea580c;
+  --accent-dark: #c2410c;
+  --accent-soft: #ffedd5;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: rgba(255, 251, 247, 0.94);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.topbar-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0.85rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 700;
+}
+
+.brand-mark {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ea580c, #f59e0b);
+  color: #ffffff;
+  display: grid;
+  place-items: center;
+  font-size: 0.85rem;
+  font-weight: 800;
+}
+
+.nav {
+  display: flex;
+  gap: 0.35rem;
+  flex-wrap: wrap;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: var(--muted);
+  font-size: 0.88rem;
+  font-weight: 500;
+  padding: 0.38rem 0.75rem;
+  border-radius: 999px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  font-weight: 600;
+}
+
+.gh-btn {
+  text-decoration: none;
+  background: var(--accent);
+  color: #ffffff;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.45rem 0.95rem;
+  border-radius: 999px;
+}
+
+.gh-btn:hover {
+  background: var(--accent-dark);
+}
+
+.wrapper {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 1.75rem 1.5rem 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.hero {
+  background: linear-gradient(135deg, #7c2d12 0%, #c2410c 55%, #ea580c 100%);
+  color: #ffffff;
+  border-radius: 1.25rem;
+  padding: 2rem 2.2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  box-shadow: 0 18px 36px rgba(194, 65, 12, 0.18);
+}
+
+.hero-main {
+  max-width: 630px;
+}
+
+.eyebrow {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.hero h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.hero-desc {
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 0.97rem;
+}
+
+.hero-cards {
+  display: flex;
+  gap: 0.8rem;
+}
+
+.mini-stat {
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 0.9rem;
+  padding: 0.85rem 1.05rem;
+  text-align: center;
+  min-width: 96px;
+}
+
+.mini-stat strong {
+  display: block;
+  font-size: 1.2rem;
+}
+
+.mini-stat span {
+  font-size: 0.78rem;
+  opacity: 0.9;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 1.1rem;
+  padding: 1.45rem 1.65rem;
+  box-shadow: 0 6px 18px rgba(28, 25, 23, 0.04);
+}
+
+.card-head {
+  margin-bottom: 0.85rem;
+}
+
+.step {
+  display: block;
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+  margin-bottom: 0.15rem;
+}
+
+.card-head h2 {
+  font-size: 1.25rem;
+}
+
+.copy {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.muted {
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.split {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.edu-row {
+  background: var(--surface-warm);
+  border: 1px solid var(--border);
+  border-radius: 0.85rem;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.edu-row h3 {
+  font-size: 1rem;
+}
+
+.pill-warm {
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.block {
+  margin-top: 1rem;
+}
+
+.block-label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+  margin-bottom: 0.45rem;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.chip {
+  background: var(--surface-warm);
+  border: 1px solid var(--border-subtle);
+  color: var(--text);
+  padding: 0.34rem 0.75rem;
+  border-radius: 0.55rem;
+  font-size: 0.86rem;
+}
+
+.chip-accent {
+  background: var(--accent-soft);
+  border-color: var(--border);
+  color: var(--accent-dark);
+  font-weight: 600;
+}
+
+.tile {
+  background: var(--surface-warm);
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.9rem;
+  padding: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.tile-tag {
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.tile h3 {
+  font-size: 1rem;
+}
+
+.tile-link {
+  margin-top: auto;
+  color: var(--accent-dark);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.88rem;
+}
+
+.tile-link:hover {
+  text-decoration: underline;
+}
+
+.tile-status {
+  margin-top: auto;
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.contact-tile {
+  background: var(--surface-warm);
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.85rem;
+  padding: 1rem;
+}
+
+.contact-tile a {
+  color: var(--accent-dark);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+.contact-tile a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 860px) {
+  .split,
+  .grid-3 {
+    grid-template-columns: 1fr;
+  }
+}
